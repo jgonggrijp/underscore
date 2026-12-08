@@ -74,9 +74,9 @@
     "gzip-size-cli": "^5.1.0",
     "husky": "^9.1.7",
     "karma": "^6.4.4",
-    "karma-qunit": "^4.2.3",
-    "karma-sauce-launcher": "^4.3.6",
-    "nyc": "^18.0.0",
+    "karma-qunit": "^3.0.0",
+    "karma-sauce-launcher": "^4.1.4",
+    "nyc": "^17.1.0",
     "qunit": "^2.26.0",
     "rollup": "^2.80.0",
     "terser": "^5.51.4"
